@@ -1,0 +1,12 @@
+{
+  "name": "esewa-khalti-mcp",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -ws",
+    "dev": "npm run dev -ws",
+    "prepublishOnly": "npm run build"
+  }
+}
