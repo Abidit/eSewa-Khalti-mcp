@@ -1,17 +1,27 @@
 # eSewa & Khalti MCP Servers
 
-This monorepo contains Model Context Protocol (MCP) servers for integrating eSewa and Khalti payment gateways into Claude.
+[![npm version](https://img.shields.io/npm/v/esewa-mcp.svg)](https://www.npmjs.com/package/esewa-mcp)
+[![npm version](https://img.shields.io/npm/v/khalti-mcp.svg)](https://www.npmjs.com/package/khalti-mcp)
+[![npm downloads](https://img.shields.io/npm/dt/esewa-mcp.svg)](https://www.npmjs.com/package/esewa-mcp)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
+Nepal's first MCP servers for eSewa and Khalti — the two dominant payment gateways in Nepal (eSewa alone
+serves 15M+ users). This monorepo lets Claude initiate and manage payments directly in conversation, with
+HMAC-SHA256 request signing so credentials never leave your own environment.
 
 ## What is MCP?
 
-The Model Context Protocol (MCP) is an open standard that enables Claude and other AI models to safely interact with tools, APIs, and data sources. MCP servers allow you to extend Claude's capabilities by exposing custom functionality through a standardized interface.
+The Model Context Protocol (MCP) is an open standard that enables Claude and other AI models to safely
+interact with tools, APIs, and data sources. MCP servers allow you to extend Claude's capabilities by
+exposing custom functionality through a standardized interface.
 
 ## What's Included
 
 This monorepo contains two MCP servers for Nepali payment gateways:
 
-- **[Khalti MCP Server](./packages/khalti-mcp)** - Integrate Khalti payment gateway with Claude
-- **[eSewa MCP Server](./packages/esewa-mcp)** - Integrate eSewa payment gateway with Claude
+- **[Khalti MCP Server](./packages/khalti-mcp)** — Integrate Khalti payment gateway with Claude
+- **[eSewa MCP Server](./packages/esewa-mcp)** — Integrate eSewa payment gateway with Claude, with
+  HMAC-SHA256 signed requests
 
 ## Quick Start
 
@@ -22,7 +32,6 @@ This monorepo contains two MCP servers for Nepali payment gateways:
    npm install
    npm run build
    ```
-
 2. Configure in `~/.config/Claude/claude_desktop_config.json`:
    ```json
    {
@@ -47,7 +56,6 @@ This monorepo contains two MCP servers for Nepali payment gateways:
      }
    }
    ```
-
 3. Restart Claude Desktop and start using payment tools in conversations.
 
 ### Using with Claude Code
@@ -73,5 +81,10 @@ npm run dev
 ## Packages
 
 See individual package READMEs for detailed documentation:
+
 - [Khalti MCP](./packages/khalti-mcp/README.md)
 - [eSewa MCP](./packages/esewa-mcp/README.md)
+
+## License
+
+MIT
