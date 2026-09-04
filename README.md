@@ -9,6 +9,8 @@ Nepal's first MCP servers for eSewa and Khalti — the two dominant payment gate
 serves 15M+ users). This monorepo lets Claude initiate and manage payments directly in conversation, with
 HMAC-SHA256 request signing so credentials never leave your own environment.
 
+<img width="1316" height="1174" alt="image" src="https://github.com/user-attachments/assets/342acc64-8a69-49cb-988c-16bccaca320f" />
+
 ## What is MCP?
 
 The Model Context Protocol (MCP) is an open standard that enables Claude and other AI models to safely
